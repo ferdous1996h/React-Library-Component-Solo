@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+body {
+  background: #e5e7eb;
+}
+#root {
+  margin: 0 auto;
+  margin-top: 80px;
+}
+.Pot{
+  max-width: 1200px;
+  margin: 0px auto;
+}
+.BadgesBtn {
+  margin: 20px 0;
+}
+.pill {
+  padding-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+.square {
+  display: flex;
+  gap: 15px;
+}
+.BadgesBtn button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+.pill button {
+  border-radius: 30px;
+}
+.banner_Sec {
+  padding: 15px 0;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.banner {
+  border: 2px solid blue;
+  padding: 10px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.success {
+  background: #ecfdf5;
+  color: #065f46;
+}
+.warning {
+  background: #fffbeb;
+  color: #b45309;
+}
+.neutral {
+  background: #eff6ff;
+  color: #1c51b9;
+}
+.danger {
+  background: #fef2f2;
+  color: #92400e;
+}
+.iconImage {
+  width: 15px;
+}
+.cardBody {
+  background: #f9fafb;
+  width: 385px;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  text-align: center;
+  position: relative;
+  margin: 40px 0;
+  border-radius: 10px;
+}
+.cardBody p {
+  color: #6b7280;
+  line-height: 24px;
+  padding-top: 17px;
+}
+.iconI {
+  position: absolute;
+  z-index: 100;
+  width: 80px;
+  top: -30px;
+}
+.CardContainer {
+  display: flex;
+  gap: 20px;
+}
+.cardBody:hover {
+  box-shadow: 0px 0px 1px 1px gray;
+}
+.testimonial_Container {
+  background: #2545b8;
+  width: 1160px;
+  height: 300px;
+  color: white;
+  position: relative;
+}
+.testi_pot{
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center ; */
+  align-items: center;
+  margin: 28px;
+}
+.testi_Image{
+  position: absolute;
+  z-index: 100;
+  width: 30%;
+  top:-12%;
+  left: 3%;
+}
+.testimonial_Text{
+  position: absolute;
+  z-index: 200;
+  left: 35%;
+  /* text-align: end; */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.testimonial_Text p{
+  font-size: large  ;
+  padding-bottom:15px ;
+}
+.testimonial_Text h6{
+  font-size: large;
+  padding-bottom: 5px;
+}
+.Pot h1{
+  padding-bottom:40px ;
+}
